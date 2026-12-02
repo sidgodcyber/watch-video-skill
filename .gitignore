@@ -1,0 +1,5 @@
+__pycache__/
+*_watch/
+video_watch/
+*.mp4
+*.mov
